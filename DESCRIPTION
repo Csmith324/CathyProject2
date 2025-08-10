@@ -1,0 +1,22 @@
+Package: CathyProject2
+Type: Package
+Title: Linear and Piecewise Regression functions
+Version: 0.1.0
+Authors@R: person(
+    "Catherine", "Smith",
+    role = c("aut", "cre"),
+    email = "csmith11085@gmail.com",
+    comment = "Student"
+  )
+Description: This package contains a linear regression function, a piecewise regression function, and a Shiny app.
+License: MIT + file LICENSE
+Encoding: UTF-8
+LazyData: true
+Imports:
+    shiny,
+    ggplot2
+Suggests:
+    testthat    
+Depends: 
+    R (>= 3.5)
+RoxygenNote: 7.3.2
